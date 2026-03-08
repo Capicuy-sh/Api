@@ -28,7 +28,7 @@ global.msgglobal = '[Error: *TypeError*] fetch failed'
 globalThis.dev = '❀ 𝙿𝚘𝚠𝚎𝚛𝚎𝚍 𝚂𝚙𝚊𝚌𝚎𝙽𝚒𝚐𝚑𝚝 ❀'
 
 global.api = {
-  url: 'http://127.0.0.1:3000'
+  url: 'https://for-api.onrender.com'
 /*
   url: 'https://api.stellarwa.xyz',
   key: 'Alba070503'
