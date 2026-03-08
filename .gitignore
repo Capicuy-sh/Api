@@ -1,0 +1,4 @@
+node_modules/
+Sessions/
+.npm/
+package-lock.json
